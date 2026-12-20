@@ -1,3 +1,3 @@
-module github.com/BonfireTrunk/torrap
+module github.com/bonfirecraft/torrap
 
 go 1.27

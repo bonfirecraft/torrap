@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/BonfireTrunk/torrap/internal/transforms"
+	"github.com/bonfirecraft/torrap/internal/transforms"
 )
 
 func managementRequest(h http.Handler, method, path, body string, headers map[string]string) *httptest.ResponseRecorder {

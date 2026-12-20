@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/BonfireTrunk/torrap/internal/transforms"
+	"github.com/bonfirecraft/torrap/internal/transforms"
 )
 
 func TestAutomaticDeliveryAtCapacity(t *testing.T) {
