@@ -13,7 +13,7 @@ proxies and load balancers.
 ## Install
 
 ```sh
-go install github.com/BonfireTrunk/torrap/cmd/torrap@latest
+go install github.com/bonfirecraft/torrap/cmd/torrap@latest
 ```
 
 Prebuilt binaries for Linux, macOS and Windows are attached to each
@@ -32,7 +32,7 @@ docker run --rm -p 127.0.0.1:8080:8080 -v torrap-rules:/transforms torrap
 ```
 
 The image includes Bun, runs as UID 65532 and exposes port 8080. The volume keeps transform definitions across container replacements. Tagged
-releases are also published to `ghcr.io/bonfiretrunk/torrap`.
+releases are also published to `ghcr.io/bonfirecraft/torrap`.
 
 For transform editing through a published Docker port, add
 `-e TORRAP_SHOW_MANAGEMENT_URL=true`. Torrap then prints a one-time management
@@ -252,7 +252,7 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/BonfireTrunk/torrap"
+	"github.com/bonfirecraft/torrap"
 )
 
 func main() {

@@ -21,7 +21,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/BonfireTrunk/torrap"
+	"github.com/bonfirecraft/torrap"
 )
 
 // version is overridden at build time: -ldflags "-X main.version=1.2.3".

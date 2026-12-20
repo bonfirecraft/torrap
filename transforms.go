@@ -17,7 +17,7 @@ import (
 	"sync"
 	"unicode/utf8"
 
-	"github.com/BonfireTrunk/torrap/internal/transforms"
+	"github.com/bonfirecraft/torrap/internal/transforms"
 )
 
 // Transforms owns one workspace's definitions, selection, and delivery history.
